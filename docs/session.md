@@ -6,3 +6,5 @@ A session works in these steps
 5. Review + fix the pr notes and merge
 
 The session is done when GitHub shows the pull request merged.
+
+14/12/26: Reviewer round 1 + 2 for 0.07 cost together $0.02.
