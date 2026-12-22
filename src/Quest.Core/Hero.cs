@@ -1,0 +1,1 @@
+﻿public record Hero(string Name, int MaxHp, int Attack, int Defense);
