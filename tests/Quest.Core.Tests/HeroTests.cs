@@ -2,13 +2,13 @@
 
 namespace Quest.Core.Tests;
 
-public class Tests
+public class HeroTests
 {
     [Test]
-    public void Test1()
+    public void NewHeroNameStaysAfterCreate()
     {
         string heroName = "hero";
-        Hero hero = new(heroName, 10, 1, 1);
-        Assert.That(hero.Name.Contains(heroName));
+        Hero hero = new(heroName, MaxHp: 10, Attack: 1, Defense: 1);
+        Assert.That(hero.Name, Is.EqualTo(heroName));
     }
 }
