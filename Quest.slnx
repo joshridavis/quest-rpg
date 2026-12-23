@@ -1,5 +1,6 @@
 <Solution>
   <Folder Name="/src/">
+    <Project Path="src/Quest.Api/Quest.Api.csproj" />
     <Project Path="src/Quest.Core/Quest.Core.csproj" />
   </Folder>
   <Folder Name="/tests/">
