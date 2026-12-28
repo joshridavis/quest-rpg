@@ -1,0 +1,29 @@
+
+INSERT INTO heroes
+VALUES(
+    1,
+    'Aria',
+    'Warrior',
+    1,
+    30,
+    8,
+    4
+),
+(
+    2,
+    'Bram',
+    'Mage',
+    1,
+    20,
+    11,
+    2
+),
+(
+    3,
+    'Cass',
+    'Rogue',
+    1,
+    24,
+    9,
+    3
+);
