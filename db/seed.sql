@@ -1,5 +1,5 @@
 
-INSERT INTO heroes
+INSERT INTO heroes(id, name, hero_class, level, max_hp, attack, defense)
 VALUES(
     1,
     'Aria',
