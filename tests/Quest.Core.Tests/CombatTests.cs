@@ -4,8 +4,6 @@ namespace Quest.Core.Tests
 {
     internal class CombatTests
     {
-        const int minDamage = 1;
-
         [TestCase]
         public void Damage_AtkHigherThanDef()
         {
@@ -24,6 +22,13 @@ namespace Quest.Core.Tests
         public void Damage_AtkLowerThanDef()
         {
             int damage = Damage(3, 10);
+            Assert.That(damage, Is.EqualTo(minDamage));
+        }
+
+        [TestCase]
+        public void Damage_ResultEqualsMinDamage()
+        {
+            int damage = Damage(5, 4);
             Assert.That(damage, Is.EqualTo(minDamage));
         }
     }

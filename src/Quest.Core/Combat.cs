@@ -1,13 +1,16 @@
-﻿namespace Quest.Core
+﻿using System.Security.Cryptography.X509Certificates;
+
+namespace Quest.Core
 {
     public static class Combat
     {
+        public const int minDamage = 1;
         public static int Damage(int attack, int defense)
         {
             int result = attack - defense;
-            if(result < 1)
+            if(result < minDamage)
             {
-                return 1;
+                return minDamage;
             }
             else
             {
