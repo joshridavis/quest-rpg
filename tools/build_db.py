@@ -18,4 +18,4 @@ def build_db(db_path, sql_files):
         conn.close()
 
 if __name__ == "__main__":
-    build_db("quest.db", ["db/schema.sql"])
+    build_db("quest.db", ["db/schema.sql", "db/seed.sql"])
